@@ -8,11 +8,13 @@
 | [0067-add-binary](https://github.com/kunosis/DSA-Leetcode/tree/main/0067-add-binary/) | Easy |
 | [0242-valid-anagram](https://github.com/kunosis/DSA-Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kunosis/DSA-Leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [3174-clear-digits](https://github.com/kunosis/DSA-Leetcode/tree/main/3174-clear-digits/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/kunosis/DSA-Leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0682-baseball-game](https://github.com/kunosis/DSA-Leetcode/tree/main/0682-baseball-game/) | Easy |
+| [3174-clear-digits](https://github.com/kunosis/DSA-Leetcode/tree/main/3174-clear-digits/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,6 +59,7 @@
 | [0682-baseball-game](https://github.com/kunosis/DSA-Leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0867-transpose-matrix](https://github.com/kunosis/DSA-Leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1929-concatenation-of-array](https://github.com/kunosis/DSA-Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [3174-clear-digits](https://github.com/kunosis/DSA-Leetcode/tree/main/3174-clear-digits/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
